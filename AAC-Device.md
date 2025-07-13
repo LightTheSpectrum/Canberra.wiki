@@ -1,1 +1,2 @@
-Welcome to the Canberra wiki!<img width="522" height="253" alt="image" src="https://github.com/user-attachments/assets/5c4fbf9e-496c-422f-b532-cea95a106c54" />
+Press a button listen to the word in any language of your choice .. let's go !!!
+<img width="522" height="253" alt="image" src="https://github.com/user-attachments/assets/5c4fbf9e-496c-422f-b532-cea95a106c54" />
